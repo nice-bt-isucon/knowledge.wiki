@@ -1,6 +1,7 @@
 ## 0. git管理する
 - https://qiita.com/tamorieeeen/items/c24f8285448b607b12dd
 - [https://isucon-workshop.trap.show/text/chapter-3/0-Github.html#:~:text=TIP-,du%20-d%201%20-h,-というコマンドを](https://isucon-workshop.trap.show/text/chapter-3/0-Github.html#:~:text=TIP-,du%20-d%201%20-h,-%E3%81%A8%E3%81%84%E3%81%86%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92)
+- https://github.com/Kaito1290/private-isu/blob/main/.gitignore
 
 ## 1. benchmarkを回してみる
 以下の手順に沿って、benchmarkを回す
