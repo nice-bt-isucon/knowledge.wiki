@@ -20,7 +20,9 @@ $ /home/isucon/private_isu.git/benchmarker/bin/benchmarker -u /home/isucon/priva
 
 ## 3. 各種ログの整形に必要なコマンドをインストールする
 ### alpコマンド
-https://github.com/isucon-2023-11-25-ajax-joins-react/secret_sauce/blob/main/script/install_alp.sh
+```bash
+$ apt update && apt install percona-toolkit
+```
 
 ### pt-query-digestコマンド
 https://github.com/isucon-2023-11-25-ajax-joins-react/secret_sauce/blob/main/script/install_pt-query-digest.sh
